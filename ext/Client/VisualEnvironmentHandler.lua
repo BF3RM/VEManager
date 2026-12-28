@@ -313,8 +313,7 @@ function VisualEnvironmentHandler:ResetPriorityOneLerps()
 
 		-- check if alive
 		if s_Object and s_Object.entity and s_Object.ve.priority == 1 then
-			self:DestroyVE(l_ID)
-			self._Lerping[l_ID] = {}
+			self:DestroyVE(l_ID) -- also ends its lerp
 		end
 	end
 end
